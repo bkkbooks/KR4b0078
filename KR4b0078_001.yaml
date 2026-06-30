@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4b0078/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 卷一角賦夫角以類推之蓋黃帝會群臣于太山作清角之音似兩鳳之雙鳴若二龍之齊吟如丹蛇之翹首似雄蛇之帶矢御覽三百三十八夫沒歸宗未嫁而亡為服議婦人夫沒無子有歸宗更出之義今姑愍彼無嗣令還其黨欲令更出則衛莊姜遣陳媯之比也于兄弟之家者兄弟宜服周受姑命而歸宗夫之餘親不應有服通典九十九
+  hash: sha256:83947edf9cfb4fe7a896a677b6fc91198f0df81651036dc927d579adc7c72ea4
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4b0078_CHANT_001-1a.1-h}
+metadata:
+  title: 谷儉集一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0078.xml
+hash: sha256:c77f6ad4e04858d518c6fee8659f6fe9d399e7b209f2d2146b450ef5f5010b1f
