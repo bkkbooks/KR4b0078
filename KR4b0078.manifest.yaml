@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4b0078/v1
 canonical_location: https://kanripo.org/bkk/KR4b0078/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 谷儉集一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR4b0078_001.yaml, hash: 'sha256:412c854029b9d34376e56852f24c22529f092e5bc961381149a8d64fc37769cf'}
+  - {seq: 1, filename: KR4b0078_001.yaml, hash: 'sha256:a20c7e37d501e10e303bacdad08f716bc607b719a790b13161b9c5f130794321'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR4b0078_001.markers.yaml, hash: 'sha256:aedd5da58bec61d142907c19e276fd3229fd0e0078e009da67f0677e67048109'}
+  - {seq: 1, role: markers, filename: assets/KR4b0078_001.markers.yaml, hash: 'sha256:242309390576d7be1676e3f95390e7c3cdef410db8795cab920c3500fdb4cc11'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 卷一
   type: section
   level: 1
-hash: sha256:0a84ae26dea222e3643398b6b7fef70a4720111ead08d4e4988badf29d65137a
+hash: sha256:e63e018718d4473567c987b562a392a1e09cb2f6e81b6178ebe0f2315d11e5c2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
